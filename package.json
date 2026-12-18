@@ -17,7 +17,7 @@
 		"@testing-library/react": "16.3.3",
 		"@testing-library/user-event": "14.6.15",
 		"@types/node": "26.6.12",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
 		"cross-env": "10.1.0",
 		"daisyui": "5.8.3",
@@ -41,7 +41,7 @@
 		"node": "26.15.1"
 	},
 	"overrides": {
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0"
 	}
 }
